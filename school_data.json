@@ -1,0 +1,53 @@
+{
+    "student": [
+        {
+            "name": "haider imam",
+            "age": 24,
+            "email": "haider123@gmail.com",
+            "roll_no": "123",
+            "grade": {
+                "english": 78.0,
+                "Science": 75.0
+            }
+        },
+        {
+            "name": "faisal khan",
+            "age": 22,
+            "email": "faisal222@gmail.com",
+            "roll_no": "124",
+            "grade": {
+                "english": 55.0
+            }
+        },
+        {
+            "name": "Hasan",
+            "age": 18,
+            "email": "hasan233@gmail.com",
+            "roll_no": "125",
+            "grade": {}
+        },
+        {
+            "name": "husain",
+            "age": 15,
+            "email": "husain123@gmail.com",
+            "roll_no": "126",
+            "grade": {}
+        }
+    ],
+    "teacher": [
+        {
+            "name": "Ali Khan",
+            "age": 48,
+            "email": "ali321@gmail.com",
+            "subject": "english",
+            "emp_id": "202"
+        },
+        {
+            "name": "rishabh",
+            "age": 30,
+            "email": "rishabh450@gmail.com",
+            "subject": "Science",
+            "emp_id": "204"
+        }
+    ]
+}
